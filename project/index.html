@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h1 id="greeting"></h1>
+<p id="dateTime"></p>
+
+<!-- TIMER -->
+<div class="card">
+    <h2>Focus Timer</h2>
+    <h1 id="timer">25:00</h1>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="stopTimer()">Stop</button>
+    <button onclick="resetTimer()">Reset</button>
+</div>
+
+<!-- TODO -->
+<div class="card">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Tambah tugas">
+    <button onclick="addTask()">Tambah</button>
+    <ul id="taskList"></ul>
+</div>
+
+<!-- QUICK LINKS -->
+<div class="card">
+    <h2>Quick Links</h2>
+    <input type="text" id="linkName" placeholder="Nama">
+    <input type="text" id="linkURL" placeholder="URL">
+    <button onclick="addLink()">Tambah</button>
+    <div id="links"></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
